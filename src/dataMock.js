@@ -1,0 +1,18 @@
+export const dataMock = [
+    {
+        title: 'Backlog',
+        issues: [],
+    },
+    {
+        title: 'Ready',
+        issues: [],
+    },
+    {
+        title: 'In Progress',
+        issues: [],
+    },
+    {
+        title: 'Finished',
+        issues: [],
+    },
+];

@@ -1,0 +1,42 @@
+.container {
+  margin-top: 12px;
+}
+
+.select {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.disabled {
+  background-color: #EBECF0;
+  color: gainsboro;
+  border: none;
+  cursor: default;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.add,
+.submit {
+  background-color: #EBECF0;
+  color: #5E6C84;
+  border: none;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.input {
+  display: block;
+  width: 95%;
+  margin-bottom: 8px;
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
