@@ -1,9 +1,14 @@
 .header {
-    max-width: 100%;
+    background-color: #0067A3;
+    display: flex;
+    justify-content: center;
+}
+
+.header_container {
+    width: 1235px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: #0067A3;
     padding-left: 8px;
     padding-right: 8px;
 }
