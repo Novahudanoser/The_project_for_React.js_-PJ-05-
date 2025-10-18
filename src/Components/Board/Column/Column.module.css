@@ -1,19 +1,51 @@
 .column {
-    background-color: #EBECF0;
+    background-color: #ebecf0;
     border-radius: 10px;
     padding: 10px;
 }
 
 .title {
-    font-family: 'Roboto', sans-serif;
+    font-family: "Roboto", sans-serif;
     font-weight: 400;
     font-size: 18px;
+    text-decoration: none; /* Убираем подчеркивание */
+    color: black; /* Устанавливаем черный цвет */
 }
 
 .list {
     list-style: none;
-    font-family: 'Roboto', sans-serif;
+    font-family: "Roboto", sans-serif;
     font-weight: 400;
     font-size: 18px;
     padding-left: 0px;
+    overflow-y: auto;
+    max-height: calc(89vh - 225px);
+    scrollbar-color: #cbcbcb #ffffff;
+}
+
+.list a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer; /* Оставляем указатель в виде руки */
+}
+
+/* Дополнительные стили для состояний ссылок */
+.list a:hover {
+    text-decoration: none;
+    color: #6586c0; /* Серый цвет при наведении */
+}
+
+/* Общие стили для всех ссылок в компоненте */
+.column a {
+    text-decoration: none;
+    color: black;
+    word-break: break-word;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+    .column {
+        width: 97%;
+    }
 }

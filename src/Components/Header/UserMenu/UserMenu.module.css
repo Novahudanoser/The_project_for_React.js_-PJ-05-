@@ -52,5 +52,10 @@
 
 .menuItem:hover {
   color: #007bff;
-  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        margin-left: auto;
+    }
 }

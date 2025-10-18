@@ -1,60 +1,91 @@
 .wrapper {
-  position: relative;
-  max-width: 600px;
-  margin: 40px auto;
-  padding: 24px;
-  background-color: white;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 63%;
+    height: 71vh;
+    margin: 40px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
 }
 
 .close {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: transparent;
-  border: none;
-  font-size: 24px;
-  cursor: pointer;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
 }
 
 .title {
-  font-size: 24px;
-  margin-bottom: 16px;
+    overflow-y: auto;
+    max-height: calc(45vh - 100px);
+    scrollbar-color: #cbcbcb #ffffff;
+    height: 19%;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 16px;
+    word-break: break-word;
+    word-wrap: break-word;
+    white-space: pre-wrap;
 }
 
-.descriptionBlock,
+.descriptionBlock {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 75%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
 .editBlock {
-  margin-top: 16px;
+    margin-top: 16px;
 }
 
 .description {
-  font-size: 16px;
-  margin-bottom: 8px;
-  white-space: pre-wrap;
+    font-size: 18px;
+    margin-bottom: 8px;
+    word-break: break-word;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    flex: 1; /* Занимает всё доступное пространство */
+    overflow-y: auto;
+    max-height: calc(89vh - 225px);
+    scrollbar-color: #cbcbcb #ffffff;
 }
 
 .editBtn,
 .saveBtn {
-  padding: 6px 12px;
-  font-size: 14px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
+    padding: 6px 12px;
+    font-size: 14px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.editBtn {
+    width: 140px;
 }
 
 .editBtn:hover,
 .saveBtn:hover {
-  background-color: #0056b3;
+    background-color: #0056b3;
 }
 
 .textarea {
-  width: 100%;
-  height: 100px;
-  padding: 8px;
-  font-size: 14px;
-  resize: vertical;
-  margin-bottom: 8px;
+    width: 100%;
+    height: 200px;
+    padding: 8px;
+    font-size: 18px;
+    resize: none;
+    margin-bottom: 8px;
+    flex: 1; /* Занимает всё доступное пространство */
+    overflow-y: auto; /* Прокрутка при необходимости */
 }

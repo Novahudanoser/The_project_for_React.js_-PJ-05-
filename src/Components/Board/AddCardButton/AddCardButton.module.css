@@ -1,42 +1,66 @@
 .container {
-  margin-top: 12px;
+    margin-top: 12px;
 }
 
 .select {
-  width: 100%;
-  padding: 6px;
-  margin-bottom: 8px;
-  border-radius: 4px;
-  font-size: 14px;
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    font-size: 14px;
 }
 
 .disabled {
-  background-color: #EBECF0;
-  color: gainsboro;
-  border: none;
-  cursor: default;
-  font-family: 'Roboto', sans-serif;
-  font-weight: 400;
-  font-size: 18px;
+    background-color: #ebecf0;
+    color: gainsboro;
+    border: none;
+    cursor: default;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    pointer-events: none; /* Блокируем взаимодействие с неактивной кнопкой */
+    border-radius: 5px;
 }
 
+/* Стили для кнопок добавления */
 .add,
 .submit {
-  background-color: #EBECF0;
-  color: #5E6C84;
-  border: none;
-  cursor: pointer;
-  font-family: 'Roboto', sans-serif;
-  font-weight: 400;
-  font-size: 18px;
+    background-color: #ebecf0;
+    color: #5e6c84;
+    border: none;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.submit {
+    background-color: #0079bf; /* Изменяем базовый цвет submit кнопки */
+    color: white; /* Меняем цвет текста на белый для лучшей читаемости */
+}
+
+.submit:hover {
+    background-color: #0056b3; /* Делаем чуть темнее при наведении */
+    color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+.add:hover {
+    background-color: white;
+    color: #5e6c84;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
 }
 
 .input {
-  display: block;
-  width: 95%;
-  margin-bottom: 8px;
-  padding: 6px;
-  font-size: 14px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+    display: block;
+    width: 95%;
+    margin-bottom: 8px;
+    padding: 6px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
 }
