@@ -14,11 +14,10 @@
     font-family: "Roboto", sans-serif;
     font-weight: 400;
     font-size: 18px;
-    pointer-events: none; /* Блокируем взаимодействие с неактивной кнопкой */
+    pointer-events: none;
     border-radius: 5px;
 }
 
-/* Стили для кнопок добавления */
 .add,
 .submit {
     background-color: #ebecf0;
@@ -33,12 +32,12 @@
 }
 
 .submit {
-    background-color: #0079bf; /* Изменяем базовый цвет submit кнопки */
-    color: white; /* Меняем цвет текста на белый для лучшей читаемости */
+    background-color: #0079bf;
+    color: white;
 }
 
 .submit:hover {
-    background-color: #0056b3; /* Делаем чуть темнее при наведении */
+    background-color: #013d7e;
     color: white;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     transform: translateY(-1px);

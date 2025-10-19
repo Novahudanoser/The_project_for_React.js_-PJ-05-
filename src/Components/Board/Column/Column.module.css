@@ -8,8 +8,8 @@
     font-family: "Roboto", sans-serif;
     font-weight: 400;
     font-size: 18px;
-    text-decoration: none; /* Убираем подчеркивание */
-    color: black; /* Устанавливаем черный цвет */
+    text-decoration: none;
+    color: black;
     margin: 0;
 }
 
@@ -28,16 +28,14 @@
 .list a {
     text-decoration: none;
     color: black;
-    cursor: pointer; /* Оставляем указатель в виде руки */
+    cursor: pointer;
 }
 
-/* Дополнительные стили для состояний ссылок */
 .list a:hover {
     text-decoration: none;
-    color: #6586c0; /* Серый цвет при наведении */
+    color: #6586c0;
 }
 
-/* Общие стили для всех ссылок в компоненте */
 .column a {
     text-decoration: none;
     color: black;

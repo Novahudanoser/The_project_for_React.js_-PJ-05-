@@ -12,13 +12,15 @@ function Column({ title, issues, columns, setColumns }) {
                     <Task key={issue.id} id={issue.id} name={issue.name} />
                 ))}
             </ul>
-            {<AddCardButton
-            columnTitle={title}
-            columns={columns}
-            setColumns={setColumns}
-            />}
+            {
+                <AddCardButton
+                    columnTitle={title}
+                    columns={columns}
+                    setColumns={setColumns}
+                />
+            }
         </div>
-    )
+    );
 }
 
-export default Column
+export default Column;
