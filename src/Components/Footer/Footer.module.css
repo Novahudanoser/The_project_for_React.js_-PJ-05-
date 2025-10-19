@@ -26,7 +26,12 @@
 .tasks {
     display: flex;
     flex-direction: row;
-    gap: 40px;
+    gap: 60px;
+    padding-left: 21px;
+}
+
+.footer_name {
+    padding-right: 40px;
 }
 
 @media (max-width: 768px) {

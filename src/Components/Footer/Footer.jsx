@@ -14,7 +14,7 @@ function Footer({ columns }) {
                     <div>Active tasks: {activeCount}</div>
                     <div>Finished tasks: {finishedCount}</div>
                 </div>
-                <div>Kanban board by Alekseev Aleksei, 2025</div>
+                <div className={styles.footer_name}>Kanban board by Alekseev Aleksei, 2025</div>
             </div>
         </footer>
     );

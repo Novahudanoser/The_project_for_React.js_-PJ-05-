@@ -57,16 +57,16 @@ function TaskPage() {
             placeholder="Enter description"
           />
           <button className={styles.saveBtn} onClick={handleSaveDescription}>
-            Save
+            Save the description
           </button>
         </div>
       ) : (
         <div className={styles.descriptionBlock}>
           <p className={styles.description}>
-            {description ? description : 'This task has no description'}
+            {description ? description : 'Add a description of the task'}
           </p>
           <button className={styles.editBtn} onClick={() => setIsEditing(true)}>
-            Edit description
+            Add a description
           </button>
         </div>
       )}

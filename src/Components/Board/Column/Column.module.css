@@ -1,7 +1,7 @@
 .column {
     background-color: #ebecf0;
     border-radius: 10px;
-    padding: 10px;
+    padding: 13px 13px 4px 13px;
 }
 
 .title {
@@ -10,9 +10,11 @@
     font-size: 18px;
     text-decoration: none; /* Убираем подчеркивание */
     color: black; /* Устанавливаем черный цвет */
+    margin: 0;
 }
 
 .list {
+    margin: 11px 0px 0px 0px;
     list-style: none;
     font-family: "Roboto", sans-serif;
     font-weight: 400;
@@ -46,6 +48,12 @@
 
 @media (max-width: 768px) {
     .column {
-        width: 97%;
+        width: 65%;
+    }
+}
+
+@media (max-width: 335px) {
+    .column {
+        width: 87%;
     }
 }
