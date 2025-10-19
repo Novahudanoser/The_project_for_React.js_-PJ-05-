@@ -77,7 +77,7 @@ function AddCardButton({ columnTitle, columns, setColumns }) {
                 type="text"
                 value={taskName}
                 onChange={(e) => setTaskName(e.target.value)}
-                placeholder="Enter task name"
+                placeholder="New task title..."
                 className={styles.input}
               />
               <button className={styles.submit} onClick={handleSubmit}>
@@ -93,7 +93,7 @@ function AddCardButton({ columnTitle, columns, setColumns }) {
               >
                 <option value="">Select task</option>
                 {previousTasks.map((task) => (
-                  <option key={task.id} value={task.id}>
+                  <option key={task.id} value={task.id} >
                     {task.name}
                   </option>
                 ))}
